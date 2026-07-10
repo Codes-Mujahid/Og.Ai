@@ -180,7 +180,7 @@ export default function Home() {
       tabs.forEach(tab => tab.addEventListener('click', handleTabClick))
       switchTab()
     } catch { void 0 }
-    
+
     const roots = []
     if (containerRef.current) {
       const riveElements = containerRef.current.querySelectorAll('[data-rive-url]')
@@ -207,7 +207,7 @@ export default function Home() {
       })
     }
 
-    let splineTeardown = () => {}
+    let splineTeardown = () => { }
     if (containerRef.current) {
       const splineHosts = Array.from(containerRef.current.querySelectorAll('[data-spline-url]'))
       if (splineHosts.length) {
@@ -328,7 +328,7 @@ export default function Home() {
         })
       })
     } catch { void 0 }
-    
+
     return () => {
       // Cleanup roots
       roots.forEach(root => {
@@ -343,7 +343,7 @@ export default function Home() {
       <LaunchCountdownPopup
         targetDate="2026-07-12T18:00:00"
         badge="Project Launch"
-        title="Launching in the next 24 hours"
+        title="Launching in the next 48 hours"
         description="A major 0G update is almost ready. This live countdown stays on the homepage and disappears automatically when the timer ends."
       />
       <div ref={containerRef} dangerouslySetInnerHTML={{ __html: bodyContent }} />
