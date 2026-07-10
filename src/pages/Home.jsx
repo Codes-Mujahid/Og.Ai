@@ -340,12 +340,12 @@ export default function Home() {
   return (
     <>
       {/* Remove this component when the launch countdown is no longer needed. */}
-      {/* <LaunchCountdownPopup
-        durationHours={24}
+      <LaunchCountdownPopup
+        targetDate="2026-07-12T18:00:00"
         badge="Project Launch"
         title="Launching in the next 24 hours"
         description="A major 0G update is almost ready. This live countdown stays on the homepage and disappears automatically when the timer ends."
-      /> */}
+      />
       <div ref={containerRef} dangerouslySetInnerHTML={{ __html: bodyContent }} />
     </>
   )
