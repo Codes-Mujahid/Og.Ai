@@ -344,7 +344,7 @@ export default function Home() {
         targetDate="2026-07-12T18:00:00"
         badge="Project Launch"
         title="Launching in the next 48 hours"
-        description="A major 0G update is almost ready. This live countdown stays on the homepage and disappears automatically when the timer ends."
+        description="The wait is almost over. We are incredibly excited to announce the official launch of OG."
       />
       <div ref={containerRef} dangerouslySetInnerHTML={{ __html: bodyContent }} />
     </>
