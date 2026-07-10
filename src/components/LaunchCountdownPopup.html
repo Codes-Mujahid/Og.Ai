@@ -1,0 +1,45 @@
+<div class="launch-popup" data-launch-popup-root>
+  <div class="launch-popup__backdrop"></div>
+  <section
+    class="launch-popup__dialog"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="launch-popup-title"
+  >
+    <button
+      type="button"
+      class="launch-popup__close"
+      data-popup-close
+      aria-label="Close launch countdown"
+    >
+      X
+    </button>
+
+    <div class="launch-popup__badge">{{badge}}</div>
+    <h2 class="launch-popup__title" id="launch-popup-title">{{title}}</h2>
+    <p class="launch-popup__description">{{description}}</p>
+
+    <div class="launch-popup__timer" aria-live="polite">
+      <div class="launch-popup__timer-card">
+        <span class="launch-popup__timer-value">{{days}}</span>
+        <span class="launch-popup__timer-label">Days</span>
+      </div>
+      <div class="launch-popup__timer-card">
+        <span class="launch-popup__timer-value">{{hours}}</span>
+        <span class="launch-popup__timer-label">Hours</span>
+      </div>
+      <div class="launch-popup__timer-card">
+        <span class="launch-popup__timer-value">{{minutes}}</span>
+        <span class="launch-popup__timer-label">Minutes</span>
+      </div>
+      <div class="launch-popup__timer-card">
+        <span class="launch-popup__timer-value">{{seconds}}</span>
+        <span class="launch-popup__timer-label">Seconds</span>
+      </div>
+    </div>
+
+    <div class="launch-popup__footer">
+      This popup will stop showing automatically when the countdown reaches zero.
+    </div>
+  </section>
+</div>

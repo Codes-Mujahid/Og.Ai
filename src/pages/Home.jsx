@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import { useRive, Layout, Fit, Alignment } from '@rive-app/react-canvas'
+import LaunchCountdownPopup from '../components/LaunchCountdownPopup.jsx'
 import homeHtml from './home.html?raw'
 import dottedBg from '../assets/images/dotted_bg.png'
 import dottedGradientBg from '../assets/images/dotted_gradient_bg.webp'
@@ -336,5 +337,16 @@ export default function Home() {
       splineTeardown()
     }
   }, [])
-  return <div ref={containerRef} dangerouslySetInnerHTML={{ __html: bodyContent }} />
+  return (
+    <>
+      {/* Remove this component when the launch countdown is no longer needed. */}
+      <LaunchCountdownPopup
+        durationHours={24}
+        badge="Project Launch"
+        title="Launching in the next 24 hours"
+        description="A major 0G update is almost ready. This live countdown stays on the homepage and disappears automatically when the timer ends."
+      />
+      <div ref={containerRef} dangerouslySetInnerHTML={{ __html: bodyContent }} />
+    </>
+  )
 }
