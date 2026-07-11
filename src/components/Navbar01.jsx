@@ -457,9 +457,9 @@ export default function Navbar01() {
             <span className="text-white">Blog</span>
           </NavLink>
 
-          <NavLink to="/contact" className="navbar01_mobile-bottom-link flex flex-col items-center">
-            <i className="fa-regular fa-comment-dots text-white"></i>
-            <span className="text-white">Contact</span>
+          <NavLink to="https://docs.0g.ai/whitepaper.pdf" target="_blank" className="navbar01_mobile-bottom-link flex flex-col items-center">
+            <i className="fa-regular fa-file text-white"></i>
+            <span className="text-white">Whitepaper</span>
           </NavLink>
 
           <NavLink to="https://app.ogai.us/login" className="navbar01_mobile-bottom-link flex flex-col items-center">
