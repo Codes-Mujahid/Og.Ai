@@ -18,8 +18,8 @@
 .launch-popup__backdrop {
   position: absolute;
   inset: 0;
-  background: rgba(4, 4, 14, 0.78);
-  backdrop-filter: blur(16px);
+  background: rgba(4, 4, 14, 0);
+  backdrop-filter: blur(0px);
 }
 
 .launch-popup__dialog {
@@ -29,8 +29,9 @@
   border: 1px solid rgba(183, 95, 255, 0.34);
   border-radius: 28px;
   background:
-    radial-gradient(circle at top, rgba(183, 95, 255, 0.28), transparent 48%),
-    linear-gradient(145deg, rgba(12, 12, 28, 0.96), rgba(20, 15, 38, 0.92));
+    radial-gradient(circle at top, rgba(183, 95, 255, 0.093), transparent 48%),
+    linear-gradient(145deg, rgba(12, 12, 28, 0.371), rgba(20, 15, 38, 0.366));
+  backdrop-filter: blur(4px) !important;
   box-shadow:
     0 30px 80px rgba(0, 0, 0, 0.56),
     inset 0 1px 0 rgba(255, 255, 255, 0.08);
@@ -123,7 +124,11 @@
   border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 22px;
   background:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.03)),
+    linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.08),
+      rgba(255, 255, 255, 0.03)
+    ),
     rgba(11, 11, 22, 0.6);
   backdrop-filter: blur(10px);
 }
