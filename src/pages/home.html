@@ -26,6 +26,31 @@
     }
 }
 
+/* arrow down animation: 29-52 */
+        .business-profile-button {
+          display: inline-flex;
+          align-items: center;
+          gap: 0.5rem;
+        }
+
+        .business-profile-button__arrow {
+          display: inline-block;
+          line-height: 1;
+          animation: business-profile-arrow-drop 1s ease-in-out infinite;
+        }
+
+        @keyframes business-profile-arrow-drop {
+          0%,
+          100% {
+            transform: translateY(0);
+            opacity: 1;
+          }
+          60% {
+            transform: translateY(0.4rem);
+            opacity: 0.7;
+          }
+        }
+
 
         .og-swiper-button-next.is-connect.swiper-button-next{
           color:#B75FFF;
@@ -301,8 +326,8 @@
                 >
                 <a
                   href="/"
-                  class="button is-secondary is-grey w-inline-block"
-                  ><div>Business Profile</div></a
+                  class="button is-secondary is-grey w-inline-block business-profile-button"
+                  ><div>Business Profile</div><span class="business-profile-button__arrow" aria-hidden="true">&#8595;</span></a
                 >
               </div>
             </div>
