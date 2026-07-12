@@ -340,12 +340,12 @@ export default function Home() {
   return (
     <>
       {/* Remove this component when the launch countdown is no longer needed. */}
-      <LaunchCountdownPopup
+      {/* <LaunchCountdownPopup
         targetDate="2026-07-12T18:00:00"
         badge="Project Launch"
         title="Launching in the next 48 hours"
         description="The wait is almost over. We are incredibly excited to announce the official launch of OG."
-      />
+      /> */}
       <div ref={containerRef} dangerouslySetInnerHTML={{ __html: bodyContent }} />
     </>
   )
