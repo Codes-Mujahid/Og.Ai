@@ -329,12 +329,27 @@ export default function Home() {
       })
     } catch { void 0 }
 
+    const founderVideoPlayers = Array.from(document.querySelectorAll('.founder-video_player'))
+    const founderVideoHandlers = founderVideoPlayers.map(player => {
+      const trigger = player.querySelector('.founder-video_trigger')
+      const frame = player.querySelector('.founder-video_frame')
+      const videoId = player.getAttribute('data-youtube-id')
+      if (!trigger || !frame || !videoId) return null
+      const handlePlay = () => {
+        frame.src = `https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0`
+        player.classList.add('is-playing')
+      }
+      trigger.addEventListener('click', handlePlay)
+      return () => trigger.removeEventListener('click', handlePlay)
+    }).filter(Boolean)
+
     return () => {
       // Cleanup roots
       roots.forEach(root => {
         setTimeout(() => root.unmount(), 0)
       })
       splineTeardown()
+      founderVideoHandlers.forEach(removeHandler => removeHandler())
     }
   }, [])
   return (

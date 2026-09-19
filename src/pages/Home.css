@@ -7,6 +7,131 @@
   pointer-events: none;
 }
 
+.section_founder-video {
+  padding-bottom: 4rem;
+  background: #fff;
+}
+
+.founder-video_header {
+  max-width: 58rem;
+  margin: 0 auto 3rem;
+  text-align: center;
+}
+
+.founder-video_header .header-eyebrow {
+  justify-content: center;
+  margin-bottom: 1.25rem;
+}
+
+.founder-video_header h2 {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  line-height: 1.08;
+  letter-spacing: -0.04em;
+}
+
+.founder-video_meta {
+  margin-top: 1.25rem;
+  color: #999;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.founder-video_meta span {
+  margin: 0 0.5rem;
+}
+
+.founder-video_player {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  border-radius: 0.75rem;
+  background: #15151b;
+}
+
+.founder-video_thumbnail,
+.founder-video_frame,
+.founder-video_overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.founder-video_thumbnail {
+  object-fit: cover;
+}
+
+.founder-video_overlay {
+  background: linear-gradient(180deg, rgba(4, 4, 8, 0.05), rgba(4, 4, 8, 0.28));
+}
+
+.founder-video_frame {
+  display: none;
+}
+
+.founder-video_trigger {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  left: 50%;
+  display: grid;
+  width: 5rem;
+  height: 5rem;
+  padding: 0;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.92);
+  cursor: pointer;
+  transform: translate(-50%, -50%);
+  transition:
+    transform 180ms ease,
+    background 180ms ease;
+}
+
+.founder-video_trigger:hover {
+  background: #fff;
+  transform: translate(-50%, -50%) scale(1.06);
+}
+
+.founder-video_play-icon {
+  width: 0;
+  height: 0;
+  margin-left: 0.25rem;
+  border-top: 0.7rem solid transparent;
+  border-bottom: 0.7rem solid transparent;
+  border-left: 1rem solid #111;
+}
+
+.founder-video_player.is-playing .founder-video_thumbnail,
+.founder-video_player.is-playing .founder-video_overlay,
+.founder-video_player.is-playing .founder-video_trigger {
+  display: none;
+}
+
+.founder-video_player.is-playing .founder-video_frame {
+  display: block;
+}
+
+@media screen and (max-width: 767px) {
+  .section_founder-video {
+    padding: 4.5rem 0;
+  }
+
+  .founder-video_header {
+    margin-bottom: 2rem;
+  }
+
+  .founder-video_trigger {
+    width: 4rem;
+    height: 4rem;
+  }
+}
+
 @supports (-webkit-touch-callout: none) {
   .hero_spline {
     transform: none !important;
