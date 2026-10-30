@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { createPortal } from 'react-dom'
 import './AnnouncementPopup.css'
 
-const RESUMPTION_DATE = '2026-11-01T00:00:00+06:00'
+const RESUMPTION_DATE = '2026-11-01T00:00:00+00:00'
 
 const updates = [
   {
@@ -126,11 +126,11 @@ export default function AnnouncementPopup() {
           ))}
         </div>
 
-        <div className="announcement-popup__resume">
+        {/* <div className="announcement-popup__resume">
           <div>
             <p className="announcement-popup__section-label">Expected resumption</p>
             <p className="announcement-popup__resume-date">
-              <span aria-hidden="true">↗</span> Sunday, 1 November 2026
+              <span aria-hidden="true">↗</span> Sunday, 1 November 2026 · 00:00 UK time
             </p>
           </div>
           <div className="announcement-popup__countdown" aria-live="polite">
@@ -141,7 +141,7 @@ export default function AnnouncementPopup() {
               </div>
             ))}
           </div>
-        </div>
+        </div> */}
 
         <div className="announcement-popup__commitment">
           <span className="announcement-popup__commitment-icon" aria-hidden="true">✦</span>
