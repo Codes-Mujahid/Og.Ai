@@ -14,6 +14,7 @@ import Accelerator from './pages/Accelerator.jsx'
 import Disclaimer from './pages/Disclaimer.jsx'
 import Footer from './components/Footer.jsx'
 import Navbar01 from './components/Navbar01.jsx'
+import AnnouncementPopup from './components/AnnouncementPopup.jsx'
 // blog_pages
 import Foundation01 from './pages/blog/Og_Foundation/Foundation01.jsx'
 import Foundation02 from './pages/blog/Og_Foundation/Foundation02.jsx'
@@ -211,6 +212,7 @@ export default function App() {
           
           <Route path="*" element={<Home />} />
         </Routes>
+        <AnnouncementPopup />
       {/* {!isLoginPath ? <Footer /> : null} */}
         <Footer />
     </div>

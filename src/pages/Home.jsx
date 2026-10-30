@@ -1,7 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import { useRive, Layout, Fit, Alignment } from '@rive-app/react-canvas'
-import LaunchCountdownPopup from '../components/LaunchCountdownPopup.jsx'
 import homeHtml from './home.html?raw'
 import dottedBg from '../assets/images/dotted_bg.png'
 import dottedGradientBg from '../assets/images/dotted_gradient_bg.webp'
@@ -354,13 +353,6 @@ export default function Home() {
   }, [])
   return (
     <>
-      {/* Remove this component when the launch countdown is no longer needed. */}
-      {/* <LaunchCountdownPopup
-        targetDate="2026-07-12T18:00:00"
-        badge="Project Launch"
-        title="Launching in the next 48 hours"
-        description="The wait is almost over. We are incredibly excited to announce the official launch of OG."
-      /> */}
       <div ref={containerRef} dangerouslySetInnerHTML={{ __html: bodyContent }} />
     </>
   )
